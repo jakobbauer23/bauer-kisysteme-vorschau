@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bauer KI-Systeme · KI-Assistent für die Website Ihres Betriebs</title>
+<meta name="description" content="KI-Assistent (Website-Chatbot) für lokale Betriebe in Graz. Beantwortet Kundenfragen sofort, auch nach Ladenschluss. 30 Tage kostenlos auf Ihrer Website testen.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script src="seite.js" defer></script>
+<script src="/widget.js" data-betrieb="bauer-kisysteme" defer></script>
+</head>
+<body class="start">
+<header class="kopf rahmen">
+  <a class="marke" href="./"><img src="icon.svg" alt="" width="34" height="34">Bauer KI-Systeme</a>
+  <a class="kopf-kontakt" href="#kontakt"><img src="jakob-bauer-klein.webp" alt="" width="36" height="36">Kontakt</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="rahmen hero-innen">
+      <div class="hero-text">
+        <h1><span>Kunden fragen.</span> <span>Ihre Website antwortet.</span></h1>
+        <p class="lead">Ihr KI-Assistent klärt die üblichen Fragen sofort, auch nach Ladenschluss. Wer sich dann bei Ihnen meldet, weiß schon Bescheid.</p>
+        <p class="knoepfe"><button type="button" class="knopf voll" data-chat-oeffnen>Assistenten ausprobieren</button><a class="neben" href="#preis">30 Tage kostenlos testen</a></p>
+        <p class="meldung" role="status" hidden></p>
+      </div>
+
+      <div class="beispiel">
+        <!-- Desktop und Handy zeigen dieselbe erfundene Website. Vorgelesen wird nur das Gespräch am Handy. -->
+        <div class="buehne"><div class="geraete" data-branche="gastro">
+          <div class="monitor" aria-hidden="true">
+            <div class="koerper">
+              <i class="bodenschatten"></i><i class="fuss"></i><i class="hals"></i>
+              <i class="lage" style="--n:6"></i><i class="lage" style="--n:5"></i><i class="lage" style="--n:4"></i><i class="lage" style="--n:3"></i><i class="lage" style="--n:2"></i><i class="lage" style="--n:1"></i>
+              <div class="glas">
+                <div class="web">
+                  <div class="web-kopf"><b data-name>Gasthaus Kürbisblüte</b><span data-punkt="0">Speisekarte</span><span data-punkt="1">Anfahrt</span><span class="web-knopf" data-punkt="2">Reservieren</span></div>
+                  <div class="web-bild">
+                    <b class="web-titel" data-titel>Speisekarte</b>
+                    <ul class="web-liste" data-zeilen><li><span>Kürbiscremesuppe</span><span>6,90</span></li><li><span>Käferbohnensalat</span><span>8,40</span></li><li><span>Backhendl</span><span>15,90</span></li><li><span>Apfelstrudel</span><span>5,20</span></li></ul>
+                    <p class="web-hinweis" data-hinweis>Dienstag bis Samstag 11 bis 22 Uhr, Montag Ruhetag</p>
+                  </div>
+                  <div class="chat">
+                    <div class="chat-kopf"><i>KI</i><span><b data-name>Gasthaus Kürbisblüte</b><small>KI-Assistent</small></span></div>
+                    <div class="chat-verlauf">
+                      <p class="blase frage" data-frage>Habt ihr am Montag offen?</p>
+                      <div class="platz"><p class="blase tippt"><i></i><i></i><i></i></p><p class="blase antwort" data-antwort>Montag ist Ruhetag. Dienstag bis Samstag haben wir von 11 bis 22 Uhr geöffnet.</p></div>
+                    </div>
+                    <div class="chat-eingabe"><span>Ihre Frage …</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="handy">
+            <div class="koerper">
+              <i class="wurf" aria-hidden="true"></i>
+              <i class="lage" style="--n:6"></i><i class="lage" style="--n:5"></i><i class="lage" style="--n:4"></i><i class="lage" style="--n:3"></i><i class="lage" style="--n:2"></i><i class="lage" style="--n:1"></i>
+              <div class="glas">
+                <div class="web">
+                  <div class="leiste" aria-hidden="true"><b>21:14</b><i></i><svg viewBox="0 0 44 14"><path d="M1 13V9h2.500v4zM5.500 13V6.500H8V13zM10 13V4h2.500v9zM14.500 13V1H17v12z"/><rect x="24" y="2" width="17" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.400"/><rect x="26" y="4" width="11" height="6" rx="1.400"/></svg></div>
+                  <div class="web-kopf" aria-hidden="true"><b data-name>Gasthaus Kürbisblüte</b><svg viewBox="0 0 20 14"><path d="M1 2h18M1 7h18M1 12h18"/></svg></div>
+                  <div class="web-bild" aria-hidden="true">
+                    <b class="web-titel" data-titel>Speisekarte</b>
+                    <ul class="web-liste" data-zeilen><li><span>Kürbiscremesuppe</span><span>6,90</span></li><li><span>Käferbohnensalat</span><span>8,40</span></li><li><span>Backhendl</span><span>15,90</span></li><li><span>Apfelstrudel</span><span>5,20</span></li></ul>
+                    <p class="web-hinweis" data-hinweis>Dienstag bis Samstag 11 bis 22 Uhr, Montag Ruhetag</p>
+                  </div>
+                  <div class="chat">
+                    <div class="chat-kopf" aria-hidden="true"><i>KI</i><span><b data-name>Gasthaus Kürbisblüte</b><small>KI-Assistent</small></span></div>
+                    <div class="chat-verlauf" aria-live="polite">
+                      <p class="blase frage" data-frage id="b-frage">Habt ihr am Montag offen?</p>
+                      <div class="platz"><p class="blase tippt" aria-hidden="true"><i></i><i></i><i></i></p><p class="blase antwort" data-antwort id="b-antwort">Montag ist Ruhetag. Dienstag bis Samstag haben wir von 11 bis 22 Uhr geöffnet.</p></div>
+                    </div>
+                    <div class="chat-eingabe" aria-hidden="true"><span>Ihre Frage …</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div></div>
+
+        <fieldset class="branchen">
+          <legend>Beispiel mit erfundenem Betrieb</legend>
+          <label><input type="radio" name="branche" value="gastro" checked><span>Gastro</span></label>
+          <label><input type="radio" name="branche" value="unterkunft"><span>Unterkunft</span></label>
+          <label><input type="radio" name="branche" value="friseur"><span>Friseur</span></label>
+          <label><input type="radio" name="branche" value="fitness"><span>Fitness</span></label>
+          <label><input type="radio" name="branche" value="fahrschule"><span>Fahrschule</span></label>
+        </fieldset>
+      </div>
+    </div>
+  </section>
+
+  <section class="nutzen rahmen" id="nutzen">
+    <h2><span>Viele Ihrer Kunden fragen längst eine KI.</span> <span>Auf Ihrer Website antwortet Ihre.</span></h2>
+    <div class="nutzen-paar">
+      <ul class="fragen" aria-hidden="true">
+        <li>Heute offen?</li>
+        <li>Was kostet das?</li>
+        <li>Wo kann ich parken?</li>
+      </ul>
+      <div class="nutzen-text">
+        <h3>Die drei Fragen, die Sie täglich hören, sind schon beantwortet.</h3>
+        <p>Sie können die Antworten auswendig. Ihr Assistent gibt sie weiter, sobald jemand fragt, auch am Abend und am Sonntag.</p>
+        <h3>Sie arbeiten in Ruhe weiter.</h3>
+        <p>Öffnungszeiten, Preise und Parkplatz beantwortet Ihr Assistent, bevor jemand zum Telefon greift. So bleibt Zeit für Gespräche, die mehr brauchen als eine Auskunft.</p>
+      </div>
+    </div>
+    <p class="klein">71 % der Internetnutzer in Österreich verwenden zumindest selten KI wie ChatGPT. <a href="https://www.gallup.at/de/newsroom/umfragen/2026/ki-ist-ein-werkzeug-kein-freund/">Gallup Österreich, Jänner 2026</a></p>
+  </section>
+
+  <section class="demo" id="demo">
+    <div class="demo-innen rahmen">
+      <h2>Stellen Sie selbst eine Frage.</h2>
+      <div>
+        <p>Auf dieser Seite läuft derselbe Assistent, den auch Ihr Betrieb bekommt. Dieser hier kennt mein Angebot. Ihr Assistent kennt Ihren Betrieb und antwortet nur mit dem, was auf Ihrer Website steht oder was Sie mir dazu sagen. Bei allem anderen nennt Ihr Assistent Ihre Telefonnummer oder Kontaktseite.</p>
+        <p class="knoepfe"><button type="button" class="knopf hell" data-chat-oeffnen>Chat öffnen</button></p>
+        <p class="meldung" role="status" hidden></p>
+        <p class="klein">Sie schreiben hier mit einer KI. Der Server steht in Wien, verarbeitet wird in der EU. Was mit Ihren Eingaben passiert, steht in der <a href="datenschutz.html#chat">Datenschutzerklärung</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="preis rahmen" id="preis">
+    <h2>Erst testen, dann zahlen.</h2>
+    <ol class="preisweg" data-auftritt>
+      <li class="gratis">
+        <span class="wann">Testmonat</span>
+        <span class="betrag">0 €</span>
+        <span class="was">30 Tage auf Ihrer eigenen Website, gerechnet ab dem Start</span>
+      </li>
+      <li class="einmal">
+        <span class="wann">Einrichtung, einmalig</span>
+        <span class="betrag">490 €</span>
+        <span class="was">Fällig erst nach dem Testmonat</span>
+      </li>
+      <li class="laufend">
+        <span class="wann">Laufender Betrieb</span>
+        <span class="betrag">149 € <small>pro Monat</small></span>
+        <span class="was">Mindestlaufzeit 6 Monate nach dem Testmonat, Kündigungsfrist 1 Monat</span>
+      </li>
+    </ol>
+    <div class="preis-text">
+      <p>Nicht überzeugt? Sie kündigen im Testmonat per <span class="fest">E-Mail</span> und zahlen nichts. Eine Woche vor Ablauf erinnere ich Sie daran. Den Vertrag unterschreiben Sie vor dem Start. Ohne Kündigung läuft er nach den 30 Tagen kostenpflichtig weiter.</p>
+      <p>Für den Start fügen Sie oder Ihr Webbetreuer eine Zeile Code in Ihre Website ein. Die Anleitung bekommen Sie von mir, und ich helfe am Telefon oder per <span class="fest">E-Mail</span>. Bis zum Start dauert es <mark class="fehlt">Dauer bis zum Start fehlt</mark>.</p>
+      <p>Im Monatspreis sind Hosting, Wartung und zwei Änderungswünsche pro Monat enthalten. Ich setze sie binnen 3 Werktagen um.</p>
+      <p class="klein"><mark class="fehlt">Hinweis zur Umsatzsteuer fehlt</mark></p>
+    </div>
+  </section>
+
+  <section class="kontakt" id="kontakt">
+    <div class="portrait"><img src="jakob-bauer.webp" alt="Jakob Bauer im weißen Hemd" width="832" height="760" loading="lazy"></div>
+    <div class="kontakt-text">
+      <h2><span class="fest">Jakob Bauer,</span> Graz</h2>
+      <p class="kontakt-lead">Sie möchten den Testmonat starten oder haben noch eine Frage? Rufen Sie an oder schreiben Sie mir. Sie sprechen direkt mit mir.</p>
+      <ul class="wege">
+        <li><a href="tel:068110390395"><span>Anrufen, Montag bis Freitag 8:30 bis <mark class="fehlt">Uhrzeit fehlt</mark> Uhr</span><strong>0681 10 390 395</strong></a></li>
+        <li><a href="mailto:jakob@bauer-kisysteme.com?subject=Anfrage%20KI-Assistent"><span>E-Mail schreiben</span><strong>jakob@bauer-kisysteme.com</strong></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="seitenfuss">
+  <div class="rahmen">
+    <span>Bauer KI-Systeme</span>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <!-- Der Grazer Uhrturm. Die Uhr geht richtig: Am echten Turm zeigt der große Zeiger die Stunden. -->
+    <svg class="uhrturm" viewBox="1164 -14 132 334" aria-hidden="true">
+      <path d="M1189 165h82v155h-82zM1176 128h108v13h-108zM1180 141h5v24h-5zM1275 141h5v24h-5zM1200 141h4v24h-4zM1256 141h4v24h-4zM1228 141h4v24h-4zM1176 163h108v9h-108zM1170 130c14-6 20-14 26-30l22-62h24l22 62c6 16 12 24 26 30zM1222 20h16v20h-16zM1217 20l13-16 13 16zM1229-12h2v18h-2z"/>
+      <circle cx="1230" cy="211" r="31"/><g><path id="zeiger-stunde" d="M1230 211v-23" stroke-width="5" transform="rotate(277 1230 211)"/><path id="zeiger-minute" d="M1230 211v-14" stroke-width="4" transform="rotate(84 1230 211)"/></g>
+    </svg>
+  </div>
+</footer>
+</body>
+</html>
